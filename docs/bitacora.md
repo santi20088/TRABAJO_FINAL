@@ -11,3 +11,5 @@ Se verificaron los archivos principales.
 Se revisaron las dependencias.
 
 Se verifico la configuracion general.
+
+Se revisaron los componentes visuales.
