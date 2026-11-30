@@ -9,3 +9,5 @@ Se reviso la estructura del proyecto.
 Se verificaron los archivos principales.
 
 Se revisaron las dependencias.
+
+Se verifico la configuracion general.
