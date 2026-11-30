@@ -7,3 +7,5 @@ Se reviso la estructura del proyecto.
 Se reviso la estructura del proyecto.
 
 Se verificaron los archivos principales.
+
+Se revisaron las dependencias.
