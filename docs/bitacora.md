@@ -3,3 +3,5 @@
 Registro de actividad inicial.
 
 Se reviso la estructura del proyecto.
+
+Se reviso la estructura del proyecto.
