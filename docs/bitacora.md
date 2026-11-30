@@ -1,3 +1,5 @@
 # Bitacora del proyecto
 
 Registro de actividad inicial.
+
+Se reviso la estructura del proyecto.
