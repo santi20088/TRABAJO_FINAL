@@ -15,3 +15,5 @@ Se verifico la configuracion general.
 Se revisaron los componentes visuales.
 
 Se verificaron las rutas de navegacion.
+
+Se reviso la organizacion del codigo.
